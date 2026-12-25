@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f4ef">
+  <meta name="description" content="A little corner of the internet, made with love.">
+  <title>A Little Note for You</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="wordmark" href="#home" aria-label="Back to top">for my love!  Serat<span>✳</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#letter">The letter</a><a href="#reasons">Little things</a>
+    </nav>
+    <button class="music-toggle" id="musicToggle" type="button" aria-pressed="false">
+      <span class="music-dot"></span><span id="musicLabel">Play our song</span>
+    </button>
+    <audio id="ourSong" src="assets/song.mp3" loop preload="none"></audio>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <p class="eyebrow reveal">A small thing, for my favourite person</p>
+      <h1 class="reveal">In a world full<br>of <em>everything,</em><br>I'd still choose you.</h1>
+      <p class="hero-copy reveal">No grand occasion. No particular reason.<br>Just a reminder that you are loved, today and every day.</p>
+      <a class="text-link reveal" href="#letter">Take a little look <span>↓</span></a>
+      <div class="hero-stamp" aria-hidden="true">YOU<br> & ME<br><span>always</span></div>
+    </section>
+
+    <section class="letter-section section" id="letter">
+      <div class="section-kicker reveal">01 / A few words</div>
+      <div class="letter-card reveal">
+        <p class="script">My dearest Serat,</p>
+        <h2>Some feelings are<br><em>better written down.</em></h2>
+        <div class="letter-body">
+          <p>Sometimes, I struggle to find the perfect words to express what you mean to me, so I made this little place to remind
+          you of something I hope you never forget: you are loved more deeply than words can ever convey.</p>
+          <p>You make ordinary moments feel special, and even the hardest days feel a little lighter. Your smile, your voice, your
+          kindness, and all those little things you do have become some of my favourite parts of life.</p>
+          <p>Thank you for being my comfort, my happiness, and the person my heart always finds its way back to. No matter how often
+          I say it or how well I express it, I hope you always feel how much I love you.</p>
+          <p class="emphasis">I am so lucky that life brought you to me.</p>
+        </div>
+        <p class="signoff">All my love, <span>♡</span></p>
+      </div>
+    </section>
+
+    <section class="reasons-section section" id="reasons">
+      <div class="section-kicker reveal">02 / The little things</div>
+      <div class="section-heading reveal">
+        <h2>A few of the<br><em>million reasons.</em></h2>
+        <p>Tap a note. There is always another reason to love you.</p>
+      </div>
+      <div class="reason-grid" id="reasonGrid">
+        <button class="reason-card reveal" type="button"><span class="reason-number">01</span><span class="reason-front">Your smile</span><span class="reason-back">It makes even an ordinary day feel like a good one.</span><span class="tap-hint">tap to open ↗</span></button>
+        <button class="reason-card reveal" type="button"><span class="reason-number">02</span><span class="reason-front">Your kindness</span><span class="reason-back">The care you give so naturally says everything about your heart.</span><span class="tap-hint">tap to open ↗</span></button>
+        <button class="reason-card reveal" type="button"><span class="reason-number">03</span><span class="reason-front">Your little habits</span><span class="reason-back">The tiny things that make you unmistakably, wonderfully you.</span><span class="tap-hint">tap to open ↗</span></button>
+        <button class="reason-card reveal" type="button"><span class="reason-number">04</span><span class="reason-front">The way we laugh</span><span class="reason-back">Our silly moments are some of my favourite memories.</span><span class="tap-hint">tap to open ↗</span></button>
+        <button class="reason-card reveal" type="button"><span class="reason-number">05</span><span class="reason-front">Your strength</span><span class="reason-back">I admire the person you are more than I can explain.</span><span class="tap-hint">tap to open ↗</span></button>
+        <button class="reason-card reveal" type="button"><span class="reason-number">06</span><span class="reason-front">Simply, you</span><span class="reason-back">There is no one else I'd rather do this life with.</span><span class="tap-hint">tap to open ↗</span></button>
+      </div>
+      <p class="small-note reveal">P.S. These are only six. I could keep going.</p>
+    </section>
+
+    <section class="game-section section">
+      <div class="section-kicker reveal">03 / A tiny game</div>
+      <div class="game-box reveal">
+        <p class="eyebrow">A very important question</p>
+        <h2>Can you catch<br><em>my heart?</em></h2>
+        <p class="game-instructions">Catch 5 little hearts. Each one comes with a tiny reminder.</p>
+        <div class="game-meta"><span id="score">HEARTS CAUGHT: 0 / 5</span><span id="gameStatus">Ready when you are</span></div>
+        <div class="game-area" id="gameArea" aria-label="Catch the falling hearts game">
+          <span class="game-placeholder">♡</span>
+        </div>
+        <button class="pill-button" id="startGame" type="button">Start our little game</button>
+        <p class="game-message" id="gameMessage" aria-live="polite">Psst… there's a surprise at the end.</p>
+      </div>
+    </section>
+
+    <section class="final-section section" id="surprise">
+      <div class="section-kicker reveal">04 / One last thing</div>
+      <div class="final-card reveal">
+        <span class="final-star">✳</span>
+        <p class="eyebrow">If you remember just one thing</p>
+        <h2>My favourite place<br>will always be <em>beside you.</em></h2>
+        <p>Whatever the days bring, whatever changes, whatever adventures are still waiting — I want to meet them with you.</p>
+        <button class="surprise-button" id="surpriseButton" type="button">A little more? <span>♡</span></button>
+        <p class="hidden-surprise" id="hiddenSurprise">I love you. On the easy days, on the messy days, and in all the ordinary moments in between. Always. ♡</p>
+      </div>
+    </section>
+  </main>
+
+  <footer><span>Made with love, just for you.</span><span>♡ &nbsp; always &nbsp; ♡</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
